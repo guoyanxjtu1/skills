@@ -1,0 +1,26 @@
+# Built-in skills maintained by Codex
+/.system/
+
+# Local environments and generated caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.venv/
+venv/
+node_modules/
+
+# Local credentials (keep distributable templates)
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

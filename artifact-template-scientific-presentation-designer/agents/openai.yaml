@@ -1,0 +1,7 @@
+interface:
+  display_name: "Scientific Presentation Designer"
+  short_description: "Scientific talks, grant defenses and editable 16:9 slides"
+  icon_large: "./assets/preview.png"
+  default_prompt: "Use $artifact-template-scientific-presentation-designer to turn my research materials into an evidence-led 16:9 scientific presentation with editable PowerPoint content and speaker notes."
+policy:
+  allow_implicit_invocation: true
