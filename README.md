@@ -1,9 +1,10 @@
 # Codex Skills
 
-本仓库同步本机 Codex 用户技能目录中的 242 项技能。
+本仓库同步本机 Codex 用户技能目录中的 263 项技能。
 
 ## 内容
 
+- 本机同步的 21 项技能包括 `biomedical-research` 和 20 个 `nature-*` 目录，其中 `nature-shared` 提供共享参考资料。
 - ToolUniverse：233 项技能，来源于 [mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse)。
 - `artifact-template-scientific-presentation-designer`：科学演示文稿模板技能。
 - `scientific-visualization`：科学可视化技能。
